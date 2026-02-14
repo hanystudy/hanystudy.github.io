@@ -1,0 +1,45 @@
+# Zola configuration
+base_url = "https://hanyi.name"
+compile_sass = true
+title = "| Wing of Dream 梦境之翼"
+description = "Han Yi's personal blog"
+generate_feeds = true
+theme = "radion"
+taxonomies = [
+    {name = "categories", feed = true, render = true},
+    {name = "tags", feed = true, render = true},
+]
+default_language = "en"
+build_search_index = true
+generate_sitemap = true
+generate_robots_txt = true
+minify_html = false
+
+[markdown]
+external_links_target_blank = true
+external_links_external = true
+external_links_no_referrer = true
+lazy_async_image = true
+
+[extra]
+author = "Han Yi"
+radion_menu = [
+    {url = "$BASE_URL/", name = "Home"},
+    {url = "$BASE_URL/about", name = "About"},
+    {url = "$BASE_URL/portfolio", name = "Portfolio"},
+    #{url = "$BASE_URL/categories", name = "categories"},
+    {url = "$BASE_URL/tags", name = "Tags"},
+]
+radion_title = "| Wing of Dream 梦境之翼"
+
+# Enable search bar
+enable_search = true
+
+# Light/Dark Mode set
+theme = "toggle"
+
+# Whether to display favicon
+favicon = true
+
+# Disable comments by default
+comments = false

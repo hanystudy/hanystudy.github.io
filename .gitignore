@@ -1,14 +1,18 @@
-.bundle
+# Zola
+public/
+themes/*/
+!themes/radion
+themes/radion/.git
+*.swp
+*~
+
+# OS
 .DS_Store
-.sass-cache
-.gist-cache
-.pygments-cache
-_deploy
-public
-sass.old
-source.old
-source/_stash
-source/stylesheets/screen.css
-vendor
-node_modules
-Gemfile.lock
+
+# Editor
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
+.claude/settings.local.json
