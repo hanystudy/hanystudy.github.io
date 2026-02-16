@@ -36,6 +36,15 @@ article[itemprop="articleBody"] {
     margin-top: 3rem !important;
     font-size: 1.2rem !important;
   }
+
+  //Fix image styling issue
+  img {
+    width: 100%;
+
+    &[src$=".png"] {
+      background: #f6f7f4;
+    }
+  }
 }
 
 fieldset {
